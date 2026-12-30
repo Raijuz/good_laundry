@@ -1,7 +1,9 @@
 import { useEffect, useState } from "react";
 
+const API_URL = (import.meta.env.VITE_API_URL || "").replace(/\/+$/, "");
+
 export async function api(path, options = {}) {
-  const res = await fetch(`/api${path}`, {
+  const res = await fetch(`${API_URL}/api${path}`, {
     headers: { "Content-Type": "application/json" },
     ...options,
   });
