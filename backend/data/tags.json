@@ -1,0 +1,702 @@
+[
+  {
+    "id": 120,
+    "name": "ẩm mốc",
+    "slug": "am-moc",
+    "count": 1,
+    "path": "/tag/am-moc"
+  },
+  {
+    "id": 135,
+    "name": "áo bị rách",
+    "slug": "ao-bi-rach",
+    "count": 1,
+    "path": "/tag/ao-bi-rach"
+  },
+  {
+    "id": 213,
+    "name": "áo sơ mi trắng",
+    "slug": "ao-so-mi-trang",
+    "count": 1,
+    "path": "/tag/ao-so-mi-trang"
+  },
+  {
+    "id": 84,
+    "name": "áo somi",
+    "slug": "ao-somi",
+    "count": 3,
+    "path": "/tag/ao-somi"
+  },
+  {
+    "id": 114,
+    "name": "áo trắng",
+    "slug": "ao-trang",
+    "count": 1,
+    "path": "/tag/ao-trang"
+  },
+  {
+    "id": 103,
+    "name": "baking soda",
+    "slug": "baking-soda",
+    "count": 6,
+    "path": "/tag/baking-soda"
+  },
+  {
+    "id": 217,
+    "name": "bàn là hơi nước",
+    "slug": "ban-la-hoi-nuoc",
+    "count": 0,
+    "path": "/tag/ban-la-hoi-nuoc"
+  },
+  {
+    "id": 85,
+    "name": "bàn ủi hơi nước",
+    "slug": "ban-ui-hoi-nuoc",
+    "count": 2,
+    "path": "/tag/ban-ui-hoi-nuoc"
+  },
+  {
+    "id": 90,
+    "name": "bàn ủi khô",
+    "slug": "ban-ui-kho",
+    "count": 1,
+    "path": "/tag/ban-ui-kho"
+  },
+  {
+    "id": 79,
+    "name": "bảo quản",
+    "slug": "bao-quan",
+    "count": 6,
+    "path": "/tag/bao-quan"
+  },
+  {
+    "id": 178,
+    "name": "bảo quản giày",
+    "slug": "bao-quan-giay",
+    "count": 1,
+    "path": "/tag/bao-quan-giay"
+  },
+  {
+    "id": 156,
+    "name": "bảo quản quần jean",
+    "slug": "bao-quan-quan-jean",
+    "count": 1,
+    "path": "/tag/bao-quan-quan-jean"
+  },
+  {
+    "id": 215,
+    "name": "bảo quản vải da",
+    "slug": "bao-quan-vai-da",
+    "count": 1,
+    "path": "/tag/bao-quan-vai-da"
+  },
+  {
+    "id": 163,
+    "name": "bảo quản vải jean",
+    "slug": "bao-quan-vai-jean",
+    "count": 1,
+    "path": "/tag/bao-quan-vai-jean"
+  },
+  {
+    "id": 60,
+    "name": "Beginners",
+    "slug": "beginners",
+    "count": 0,
+    "path": "/tag/beginners"
+  },
+  {
+    "id": 189,
+    "name": "bột giặt và nước giặt",
+    "slug": "bot-giat-va-nuoc-giat",
+    "count": 1,
+    "path": "/tag/bot-giat-va-nuoc-giat"
+  },
+  {
+    "id": 152,
+    "name": "các chất vải",
+    "slug": "cac-chat-vai",
+    "count": 1,
+    "path": "/tag/cac-chat-vai"
+  },
+  {
+    "id": 80,
+    "name": "cách giặt máy",
+    "slug": "cach-giat-may",
+    "count": 8,
+    "path": "/tag/cach-giat-may"
+  },
+  {
+    "id": 81,
+    "name": "cách phơi đồ",
+    "slug": "cach-phoi-do",
+    "count": 3,
+    "path": "/tag/cach-phoi-do"
+  },
+  {
+    "id": 86,
+    "name": "cách phơi quần áo",
+    "slug": "cach-phoi-quan-ao",
+    "count": 4,
+    "path": "/tag/cach-phoi-quan-ao"
+  },
+  {
+    "id": 91,
+    "name": "cách ủi đồ",
+    "slug": "cach-ui-do",
+    "count": 1,
+    "path": "/tag/cach-ui-do"
+  },
+  {
+    "id": 204,
+    "name": "cách vệ sinh máy giặt",
+    "slug": "cach-ve-sinh-may-giat",
+    "count": 1,
+    "path": "/tag/cach-ve-sinh-may-giat"
+  },
+  {
+    "id": 104,
+    "name": "chanh",
+    "slug": "chanh",
+    "count": 1,
+    "path": "/tag/chanh"
+  },
+  {
+    "id": 214,
+    "name": "chất liệu da",
+    "slug": "chat-lieu-da",
+    "count": 1,
+    "path": "/tag/chat-lieu-da"
+  },
+  {
+    "id": 161,
+    "name": "chất tẩy",
+    "slug": "chat-tay",
+    "count": 1,
+    "path": "/tag/chat-tay"
+  },
+  {
+    "id": 142,
+    "name": "chất tẩy hại quần áo",
+    "slug": "chat-tay-hai-quan-ao",
+    "count": 1,
+    "path": "/tag/chat-tay-hai-quan-ao"
+  },
+  {
+    "id": 145,
+    "name": "chất vải mỏng",
+    "slug": "chat-vai-mong",
+    "count": 1,
+    "path": "/tag/chat-vai-mong"
+  },
+  {
+    "id": 146,
+    "name": "chất vải nhạy cảm",
+    "slug": "chat-vai-nhay-cam",
+    "count": 1,
+    "path": "/tag/chat-vai-nhay-cam"
+  },
+  {
+    "id": 92,
+    "name": "chọn bàn ủi",
+    "slug": "chon-ban-ui",
+    "count": 1,
+    "path": "/tag/chon-ban-ui"
+  },
+  {
+    "id": 159,
+    "name": "chống phai màu",
+    "slug": "chong-phai-mau",
+    "count": 1,
+    "path": "/tag/chong-phai-mau"
+  },
+  {
+    "id": 106,
+    "name": "cồn",
+    "slug": "con",
+    "count": 1,
+    "path": "/tag/con"
+  },
+  {
+    "id": 187,
+    "name": "công dụng baking soda",
+    "slug": "cong-dung-baking-soda",
+    "count": 1,
+    "path": "/tag/cong-dung-baking-soda"
+  },
+  {
+    "id": 186,
+    "name": "công dụng của đường",
+    "slug": "cong-dung-cua-duong",
+    "count": 1,
+    "path": "/tag/cong-dung-cua-duong"
+  },
+  {
+    "id": 5,
+    "name": "css3",
+    "slug": "css3",
+    "count": 0,
+    "path": "/tag/css3"
+  },
+  {
+    "id": 176,
+    "name": "cửa hàng giặt là",
+    "slug": "cua-hang-giat-la",
+    "count": 1,
+    "path": "/tag/cua-hang-giat-la"
+  },
+  {
+    "id": 167,
+    "name": "cửa hàng giặt ủi",
+    "slug": "cua-hang-giat-ui",
+    "count": 1,
+    "path": "/tag/cua-hang-giat-ui"
+  },
+  {
+    "id": 6,
+    "name": "design",
+    "slug": "design",
+    "count": 0,
+    "path": "/tag/design"
+  },
+  {
+    "id": 216,
+    "name": "đồ da",
+    "slug": "do-da",
+    "count": 1,
+    "path": "/tag/do-da"
+  },
+  {
+    "id": 7,
+    "name": "eclipse",
+    "slug": "eclipse",
+    "count": 0,
+    "path": "/tag/eclipse"
+  },
+  {
+    "id": 61,
+    "name": "Experts",
+    "slug": "experts",
+    "count": 0,
+    "path": "/tag/experts"
+  },
+  {
+    "id": 8,
+    "name": "framework",
+    "slug": "framework",
+    "count": 0,
+    "path": "/tag/framework"
+  },
+  {
+    "id": 206,
+    "name": "giấm",
+    "slug": "giam",
+    "count": 2,
+    "path": "/tag/giam"
+  },
+  {
+    "id": 105,
+    "name": "giấm ăn",
+    "slug": "giam-an",
+    "count": 3,
+    "path": "/tag/giam-an"
+  },
+  {
+    "id": 172,
+    "name": "giao nhận tận nơi",
+    "slug": "giao-nhan-tan-noi",
+    "count": 1,
+    "path": "/tag/giao-nhan-tan-noi"
+  },
+  {
+    "id": 154,
+    "name": "giặt đồ đúng cách",
+    "slug": "giat-do-dung-cach",
+    "count": 1,
+    "path": "/tag/giat-do-dung-cach"
+  },
+  {
+    "id": 147,
+    "name": "giặt đồ nước lạnh",
+    "slug": "giat-do-nuoc-lanh",
+    "count": 1,
+    "path": "/tag/giat-do-nuoc-lanh"
+  },
+  {
+    "id": 173,
+    "name": "giặt đồ ship",
+    "slug": "giat-do-ship",
+    "count": 1,
+    "path": "/tag/giat-do-ship"
+  },
+  {
+    "id": 179,
+    "name": "giặt giày",
+    "slug": "giat-giay",
+    "count": 1,
+    "path": "/tag/giat-giay"
+  },
+  {
+    "id": 180,
+    "name": "giặt giày mùa mưa",
+    "slug": "giat-giay-mua-mua",
+    "count": 1,
+    "path": "/tag/giat-giay-mua-mua"
+  },
+  {
+    "id": 140,
+    "name": "giặt hấp",
+    "slug": "giat-hap",
+    "count": 1,
+    "path": "/tag/giat-hap"
+  },
+  {
+    "id": 138,
+    "name": "giặt khô",
+    "slug": "giat-kho",
+    "count": 1,
+    "path": "/tag/giat-kho"
+  },
+  {
+    "id": 177,
+    "name": "giặt là",
+    "slug": "giat-la",
+    "count": 1,
+    "path": "/tag/giat-la"
+  },
+  {
+    "id": 137,
+    "name": "giặt lấy liền",
+    "slug": "giat-lay-lien",
+    "count": 1,
+    "path": "/tag/giat-lay-lien"
+  },
+  {
+    "id": 123,
+    "name": "giặt máy",
+    "slug": "giat-may",
+    "count": 2,
+    "path": "/tag/giat-may"
+  },
+  {
+    "id": 158,
+    "name": "giặt máy hại đồ",
+    "slug": "giat-may-hai-do",
+    "count": 1,
+    "path": "/tag/giat-may-hai-do"
+  },
+  {
+    "id": 139,
+    "name": "giặt ngưng tụ",
+    "slug": "giat-ngung-tu",
+    "count": 1,
+    "path": "/tag/giat-ngung-tu"
+  },
+  {
+    "id": 175,
+    "name": "giặt nhanh",
+    "slug": "giat-nhanh",
+    "count": 1,
+    "path": "/tag/giat-nhanh"
+  },
+  {
+    "id": 155,
+    "name": "giặt sạch",
+    "slug": "giat-sach",
+    "count": 1,
+    "path": "/tag/giat-sach"
+  },
+  {
+    "id": 149,
+    "name": "giặt sạch đồ",
+    "slug": "giat-sach-do",
+    "count": 1,
+    "path": "/tag/giat-sach-do"
+  },
+  {
+    "id": 194,
+    "name": "giặt sấy đơn hàng lớn",
+    "slug": "giat-say-don-hang-lon",
+    "count": 1,
+    "path": "/tag/giat-say-don-hang-lon"
+  },
+  {
+    "id": 193,
+    "name": "giặt sấy khối lượng lớn",
+    "slug": "giat-say-khoi-luong-lon",
+    "count": 1,
+    "path": "/tag/giat-say-khoi-luong-lon"
+  },
+  {
+    "id": 190,
+    "name": "giặt sấy nhà hàng",
+    "slug": "giat-say-nha-hang",
+    "count": 2,
+    "path": "/tag/giat-say-nha-hang"
+  },
+  {
+    "id": 126,
+    "name": "Giặt Sấy Nhanh",
+    "slug": "giat-say-nhanh",
+    "count": 10,
+    "path": "/tag/giat-say-nhanh"
+  },
+  {
+    "id": 195,
+    "name": "giặt sấy quận 1",
+    "slug": "giat-say-quan-1",
+    "count": 1,
+    "path": "/tag/giat-say-quan-1"
+  },
+  {
+    "id": 199,
+    "name": "giặt sấy quận 10",
+    "slug": "giat-say-quan-10",
+    "count": 1,
+    "path": "/tag/giat-say-quan-10"
+  },
+  {
+    "id": 196,
+    "name": "giặt sấy quận 3",
+    "slug": "giat-say-quan-3",
+    "count": 1,
+    "path": "/tag/giat-say-quan-3"
+  },
+  {
+    "id": 197,
+    "name": "giặt sấy quận 5",
+    "slug": "giat-say-quan-5",
+    "count": 1,
+    "path": "/tag/giat-say-quan-5"
+  },
+  {
+    "id": 191,
+    "name": "giặt sấy quán ăn",
+    "slug": "giat-say-quan-an",
+    "count": 2,
+    "path": "/tag/giat-say-quan-an"
+  },
+  {
+    "id": 198,
+    "name": "giặt sấy quận pnhuận",
+    "slug": "giat-say-quan-pnhuan",
+    "count": 1,
+    "path": "/tag/giat-say-quan-pnhuan"
+  },
+  {
+    "id": 192,
+    "name": "giặt sấy siêu tốc",
+    "slug": "giat-say-sieu-toc",
+    "count": 1,
+    "path": "/tag/giat-say-sieu-toc"
+  },
+  {
+    "id": 174,
+    "name": "giặt ship",
+    "slug": "giat-ship",
+    "count": 1,
+    "path": "/tag/giat-ship"
+  },
+  {
+    "id": 188,
+    "name": "giặt ủi nhanh",
+    "slug": "giat-ui-nhanh",
+    "count": 1,
+    "path": "/tag/giat-ui-nhanh"
+  },
+  {
+    "id": 218,
+    "name": "giatsaynhanh",
+    "slug": "giatsaynhanh",
+    "count": 0,
+    "path": "/tag/giatsaynhanh"
+  },
+  {
+    "id": 209,
+    "name": "giatsaynhanh.vn",
+    "slug": "giatsaynhanh-vn",
+    "count": 2,
+    "path": "/tag/giatsaynhanh-vn"
+  },
+  {
+    "id": 208,
+    "name": "giày da lộn",
+    "slug": "giay-da-lon",
+    "count": 1,
+    "path": "/tag/giay-da-lon"
+  },
+  {
+    "id": 157,
+    "name": "giữ quần áo",
+    "slug": "giu-quan-ao",
+    "count": 1,
+    "path": "/tag/giu-quan-ao"
+  },
+  {
+    "id": 9,
+    "name": "grid",
+    "slug": "grid",
+    "count": 0,
+    "path": "/tag/grid"
+  },
+  {
+    "id": 107,
+    "name": "hàn the",
+    "slug": "han-the",
+    "count": 1,
+    "path": "/tag/han-the"
+  },
+  {
+    "id": 151,
+    "name": "hiểu chất vải",
+    "slug": "hieu-chat-vai",
+    "count": 1,
+    "path": "/tag/hieu-chat-vai"
+  },
+  {
+    "id": 203,
+    "name": "hiệu quả máy giặt cửa trước",
+    "slug": "hieu-qua-may-giat-cua-truoc",
+    "count": 1,
+    "path": "/tag/hieu-qua-may-giat-cua-truoc"
+  },
+  {
+    "id": 168,
+    "name": "home laundry",
+    "slug": "home-laundry",
+    "count": 1,
+    "path": "/tag/home-laundry"
+  },
+  {
+    "id": 10,
+    "name": "html5",
+    "slug": "html5",
+    "count": 0,
+    "path": "/tag/html5"
+  },
+  {
+    "id": 62,
+    "name": "Intermediates",
+    "slug": "intermediates",
+    "count": 0,
+    "path": "/tag/intermediates"
+  },
+  {
+    "id": 164,
+    "name": "ít giặt quần jean",
+    "slug": "it-giat-quan-jean",
+    "count": 1,
+    "path": "/tag/it-giat-quan-jean"
+  },
+  {
+    "id": 109,
+    "name": "kem cạo râu",
+    "slug": "kem-cao-rau",
+    "count": 1,
+    "path": "/tag/kem-cao-rau"
+  },
+  {
+    "id": 110,
+    "name": "kem nền",
+    "slug": "kem-nen",
+    "count": 1,
+    "path": "/tag/kem-nen"
+  },
+  {
+    "id": 97,
+    "name": "kẹo cao su",
+    "slug": "keo-cao-su",
+    "count": 1,
+    "path": "/tag/keo-cao-su"
+  },
+  {
+    "id": 111,
+    "name": "khăn ấm",
+    "slug": "khan-am",
+    "count": 1,
+    "path": "/tag/khan-am"
+  },
+  {
+    "id": 210,
+    "name": "khử mùi hôi quần áo",
+    "slug": "khu-mui-hoi-quan-ao",
+    "count": 1,
+    "path": "/tag/khu-mui-hoi-quan-ao"
+  },
+  {
+    "id": 127,
+    "name": "khuyến mãi",
+    "slug": "khuyen-mai",
+    "count": 1,
+    "path": "/tag/khuyen-mai"
+  },
+  {
+    "id": 150,
+    "name": "ký hiệu giặt",
+    "slug": "ky-hieu-giat",
+    "count": 1,
+    "path": "/tag/ky-hieu-giat"
+  },
+  {
+    "id": 148,
+    "name": "ký hiệu giặt ủi",
+    "slug": "ky-hieu-giat-ui",
+    "count": 1,
+    "path": "/tag/ky-hieu-giat-ui"
+  },
+  {
+    "id": 129,
+    "name": "laundry",
+    "slug": "laundry",
+    "count": 1,
+    "path": "/tag/laundry"
+  },
+  {
+    "id": 171,
+    "name": "laundry house",
+    "slug": "laundry-house",
+    "count": 1,
+    "path": "/tag/laundry-house"
+  },
+  {
+    "id": 128,
+    "name": "Laundry.vn",
+    "slug": "laundry-vn",
+    "count": 1,
+    "path": "/tag/laundry-vn"
+  },
+  {
+    "id": 153,
+    "name": "logo quần áo",
+    "slug": "logo-quan-ao",
+    "count": 1,
+    "path": "/tag/logo-quan-ao"
+  },
+  {
+    "id": 201,
+    "name": "máy giặt cửa trên",
+    "slug": "may-giat-cua-tren",
+    "count": 1,
+    "path": "/tag/may-giat-cua-tren"
+  },
+  {
+    "id": 200,
+    "name": "máy giặt cửa trước",
+    "slug": "may-giat-cua-truoc",
+    "count": 2,
+    "path": "/tag/may-giat-cua-truoc"
+  },
+  {
+    "id": 82,
+    "name": "mẹo giặt ủi",
+    "slug": "meo-giat-ui",
+    "count": 8,
+    "path": "/tag/meo-giat-ui"
+  },
+  {
+    "id": 182,
+    "name": "mẹo ở khách sạn",
+    "slug": "meo-o-khach-san",
+    "count": 1,
+    "path": "/tag/meo-o-khach-san"
+  }
+]

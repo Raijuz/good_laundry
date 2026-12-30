@@ -1,0 +1,47 @@
+[
+  {
+    "id": 34,
+    "name": "Giặt sấy nhanh",
+    "slug": "giat-say-nhanh",
+    "parent": 0,
+    "count": 0,
+    "path": "/category/giat-say-nhanh",
+    "description": ""
+  },
+  {
+    "id": 54,
+    "name": "Kinh nghiệm giặt sấy",
+    "slug": "kinh-nghiem-giat-say",
+    "parent": 0,
+    "count": 22,
+    "path": "/category/kinh-nghiem-giat-say",
+    "description": ""
+  },
+  {
+    "id": 53,
+    "name": "Mẹo giặt ủi",
+    "slug": "meo-giat-ui",
+    "parent": 54,
+    "count": 16,
+    "path": "/category/kinh-nghiem-giat-say/meo-giat-ui",
+    "description": ""
+  },
+  {
+    "id": 1,
+    "name": "Tin tức",
+    "slug": "tin-tuc",
+    "parent": 0,
+    "count": 15,
+    "path": "/category/tin-tuc",
+    "description": ""
+  },
+  {
+    "id": 96,
+    "name": "Xử lý vết bẩn",
+    "slug": "xu-ly-vet-ban",
+    "parent": 54,
+    "count": 10,
+    "path": "/category/kinh-nghiem-giat-say/xu-ly-vet-ban",
+    "description": ""
+  }
+]
